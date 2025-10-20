@@ -1,7 +1,3 @@
-Below is a comprehensive README script for a `pbs_quota_monitor` script, including usage of the `-m https.server` option to view the admin dashboard. The content covers deployment, configuration, operation, and dashboard access in detail. Adjust any script/file names to fit your specific repository structure.
-
-***
-
 # PBS Quota Monitor
 
 `pbs_quota_monitor` is a Python script designed to monitor and enforce user core-hour quotas on PBS (Portable Batch System) clusters. The script provides real-time quota tracking, sends user alerts on quota breaches, and offers an admin dashboard available via a local HTTPS server.
